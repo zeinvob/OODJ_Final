@@ -1,0 +1,43 @@
+C100,A100,D102,2025-07-02 14:25,Eye irritation,Blurred vision,Ophthalmic dryness,None
+C101,A101,D103,2025-07-03 09:10,Chest pain,Shortness of breath,Minor arrhythmia,None
+C102,A102,D102,2025-07-04 15:10,Routine eye check,Headache,Ocular strain,Penicillin
+C103,A103,D105,2025-07-05 11:20,Knee discomfort,Joint pain,Early arthritis,None
+C104,A104,D102,2025-07-06 14:05,Follow-up,Dry eyes,Eye fatigue,Dust allergy
+C105,A105,D106,2025-07-07 15:35,Frequent migraines,Headache,Nerve tension,Gluten
+C106,A106,D103,2025-07-08 10:05,Heart checkup,Palpitations,Stable hypertension,None
+C100,A107,D107,2025-07-09 12:05,Child fever,High temperature,Viral fever,None
+C101,A108,D108,2025-07-10 14:35,Ear pain,Blocked ear canal,Minor infection,None
+C102,A109,D109,2025-07-11 09:35,Pain during urination,Frequent urination,UTI,Penicillin
+C103,A110,D110,2025-07-12 11:20,Regular screening,Fatigue,No malignancy,None
+C104,A111,D111,2025-07-13 13:05,Anxiety issues,Sleeplessness,Mild anxiety disorder,None
+C106,A113,D100,2025-07-15 09:05,Routine checkup,Lower abdominal pain,Cyst identified,None
+C100,A114,D104,2025-07-16 11:50,Skin rash,Itching,Dermatitis,Pollen
+C101,A115,D105,2025-07-17 15:20,Back pain,Muscle stiffness,Strain,None
+C102,A116,D106,2025-07-18 09:35,Headache follow-up,Dizziness,Improving condition,None
+C103,A117,D107,2025-07-19 11:05,Child cough,Cough and sore throat,Bronchitis,None
+C104,A118,D108,2025-07-20 14:35,Nasal congestion,Sneezing,Sinus infection,None
+C106,A120,D110,2025-07-22 10:05,Oncology checkup,Fatigue,Stable post-treatment,None
+C100,A121,D111,2025-07-23 12:05,Depression follow-up,Low mood,Stable condition,None
+C101,A122,D112,2025-07-24 14:05,General fever,Fever and cough,Seasonal flu,None
+C102,A123,D100,2025-07-25 09:35,Menstrual cramps,Abdominal pain,Normal cycle,None
+C103,A124,D103,2025-07-26 11:35,Heart follow-up,Chest pressure,No abnormality,None
+C104,A125,D102,2025-07-27 14:05,Vision issue,Watery eyes,Eye dryness,Asthma
+C105,A126,D104,2025-07-28 09:50,Skin dryness,Itchy skin,Eczema,None
+C106,A127,D105,2025-07-29 11:35,Knee swelling,Joint stiffness,Arthritis,None
+C100,A128,D106,2025-07-30 14:05,Headache,Neck pain,Tension headache,None
+C101,A129,D107,2025-07-31 16:05,Child allergy,Sneezing,Allergic rhinitis,None
+C104,A130,D100,2025-08-01 10:05,Check-up,Abdominal discomfort,Normal,None
+C102,A131,D102,2025-08-02 09:05,Eye pain,Blurry vision,Ocular strain,None
+C103,A132,D102,2025-08-03 11:20,Eye follow-up,Dry eyes,Improved,None
+C104,A133,D102,2025-08-04 14:05,Follow-up,Eye irritation,Stable,None
+C105,A134,D102,2025-08-05 09:35,Routine eye test,Blurred vision,Myopia,None
+C106,A135,D102,2025-08-06 11:50,Follow-up,Eye redness,Eye infection,None
+C101,A137,D102,2025-08-08 10:05,Eye discomfort,Light sensitivity,Allergic conjunctivitis,Dust
+C102,A138,D102,2025-08-09 12:35,Vision check,Headache,Ocular fatigue,None
+C103,A139,D102,2025-08-10 14:20,Follow-up,Eye strain,Stable vision,None
+C104,A140,D102,2025-09-05 10:20,Eye recheck,Dryness,Improved vision,None
+C105,A141,D102,2025-09-20 13:35,Follow-up,Blurred vision,Stable condition,None
+C106,A142,D102,2025-10-07 09:05,Vision assessment,Eye strain,Healthy eyes,None
+C100,A143,D102,2025-10-07 11:05,Eye pain,Blurred vision,Ocular fatigue,None
+C103,A146,D102,2025-10-08 11:15,Eye irritation,Headache,Eye dryness,None
+

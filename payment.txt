@@ -1,0 +1,48 @@
+I100,A100,200.0,Cash,2025-07-02,Ophthalmology Consultation Fee
+I101,A101,310.0,Card,2025-07-03,Cardiology Checkup
+I102,A102,250.0,Cash,2025-07-04,Ophthalmology Eye Test
+I103,A103,400.0,Card,2025-07-05,Orthopedic Examination
+I104,A104,230.0,Cash,2025-07-06,Ophthalmology Eye Screening
+I105,A105,260.0,Card,2025-07-07,Neurology Consultation
+I106,A106,350.0,Cash,2025-07-08,Cardiology Heart Evaluation
+I107,A107,280.0,Card,2025-07-09,Pediatric Health Check
+I108,A108,260.0,Cash,2025-07-10,ENT Examination
+I109,A109,240.0,Cash,2025-07-11,Urology Consultation
+I110,A110,390.0,Card,2025-07-12,Oncology Cancer Screening
+I111,A111,410.0,Card,2025-07-13,Psychiatric Counseling
+I113,A113,330.0,Card,2025-07-15,Gynecology Examination
+I114,A114,275.0,Cash,2025-07-16,Dermatology Skin Treatment
+I115,A115,295.0,Cash,2025-07-17,Orthopedic Therapy Session
+I116,A116,315.0,Card,2025-07-18,Neurology Diagnostic Session
+I117,A117,425.0,Card,2025-07-19,Pediatric Consultation
+I118,A118,360.0,Cash,2025-07-20,ENT Medical Check
+I120,A120,290.0,Card,2025-07-22,Oncology Medical Review
+I121,A121,305.0,Card,2025-07-23,Psychiatry Follow-up
+I122,A122,195.0,Cash,2025-07-24,General Consultation
+I123,A123,220.0,Card,2025-07-25,Gynecology Follow-up Visit
+I124,A124,410.0,Card,2025-07-26,Cardiology Follow-up Consultation
+I125,A125,240.0,Cash,2025-07-27,Ophthalmology Eye Care
+I126,A126,310.0,Cash,2025-07-28,Dermatology Consultation
+I127,A127,390.0,Card,2025-07-29,Orthopedic Diagnostic Visit
+I128,A128,280.0,Card,2025-07-30,Neurology Follow-up Visit
+I129,A129,250.0,Cash,2025-07-31,Pediatric Session
+I130,A130,260.0,Cash,2025-08-01,Gynecology Screening Fee
+I131,A131,265.0,Card,2025-08-02,Ophthalmology Checkup
+I132,A132,270.0,Cash,2025-08-03,Ophthalmology Review
+I133,A133,275.0,Card,2025-08-04,Ophthalmology Follow-up
+I134,A134,300.0,Cash,2025-08-05,Ophthalmology Medical Checkup
+I135,A135,310.0,Card,2025-08-06,Ophthalmology Vision Test
+I137,A137,280.0,Cash,2025-08-08,Ophthalmology Eye Examination
+I138,A138,295.0,Cash,2025-08-09,Ophthalmology Eye Follow-up
+I139,A139,320.0,Card,2025-08-10,Ophthalmology Treatment Session
+I140,A140,250.0,Cash,2025-09-05,Ophthalmology Follow-up Review
+I141,A141,270.0,Card,2025-09-20,Ophthalmology Check and Report
+I142,A142,275.0,Cash,2025-10-07,Ophthalmology Final Review
+I143,A143,290.0,Card,2025-10-07,Ophthalmology Follow-up Visit
+I144,A144,295.0,Cash,2025-10-07,Ophthalmology Eye Care Fee
+I145,A145,310.0,Card,2025-10-07,Ophthalmology Follow-up Session
+I146,A146,310.0,Card,2025-10-08,Ophthalmology Follow-up Session
+I147,A147,280.0,Cash,2025-10-08,Ophthalmology Examination Fee
+I148,A148,300.0,,2025-10-09,Cardiology Consultation Fee
+I149,A149,250.0,,2025-10-09,Dermatology Skin Check
+I150,A150,350.0,,2025-10-09,Orthopedic Examination

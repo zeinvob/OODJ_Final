@@ -1,0 +1,50 @@
+C100,D100,Very caring and helpful,5,2025-09-22
+C101,S101,Staff was supportive,4,2025-09-23
+C102,D102,Doctor explained clearly,5,2025-09-24
+C103,D105,Orthopedic doctor was great,4,2025-09-25
+C104,S102,Staff was polite,5,2025-09-25
+C105,D106,Neurologist attentive,4,2025-09-25
+C106,D103,Knowledgeable cardiologist,5,2025-09-26
+C100,D107,Doctor kind with kids,5,2025-09-26
+C101,D108,Quick ENT service,4,2025-09-26
+C102,D109,Excellent urology consultation,5,2025-09-27
+C103,D110,Supportive oncologist,5,2025-09-27
+C104,D111,Good psychiatrist,4,2025-09-27
+C105,D112,General checkup was smooth,4,2025-09-27
+C106,D104,Dermatologist was friendly,5,2025-09-28
+C100,S100,Staff was very helpful,5,2025-09-28
+C101,D105,Orthopedic explained well,4,2025-09-28
+C102,D106,Neurologist patient,5,2025-09-29
+C103,D107,Pediatrician was great,5,2025-09-29
+C104,D108,ENT service fast,4,2025-09-29
+C105,D109,Urologist was supportive,4,2025-09-29
+C106,D110,Oncologist explained options,5,2025-09-30
+C100,D111,Psychiatrist very understanding,5,2025-09-30
+C101,D112,General physician was kind,4,2025-09-30
+C102,D100,Gynecologist was thorough,5,2025-10-01
+C103,D103,Heart doctor gave confidence,5,2025-10-01
+C104,D102,Eye doctor helpful,4,2025-10-01
+C105,D104,Good skin consultation,5,2025-10-02
+C106,D105,Orthopedic was professional,4,2025-10-02
+C100,D106,Neurology follow-up excellent,5,2025-10-02
+C101,D107,Pediatrician caring,5,2025-10-02
+C102,S100,Reception staff was very welcoming,5,2025-09-22
+C103,S101,Assisted me quickly with paperwork,4,2025-09-23
+C104,S102,Nurse was gentle during checkup,5,2025-09-24
+C105,S100,Helped me schedule follow-up easily,5,2025-09-25
+C106,S101,Guided me to the right department,4,2025-09-26
+C100,S102,Explained payment process clearly,5,2025-09-26
+C101,S100,Polite and professional,5,2025-09-27
+C102,S101,Staff handled my reports carefully,4,2025-09-28
+C103,S102,Checked my vitals thoroughly,5,2025-09-29
+C104,S100,Front desk staff was courteous,5,2025-09-29
+C100,D102,Doctor was very patient and explained clearly,5,2025-09-22
+C101,D102,Felt comfortable and staff was supportive,4,2025-09-25
+C102,D102,Quick consultation but helpful advice,4,2025-09-29
+C103,D102,Doctor listened carefully and gave good treatment,5,2025-10-01
+C104,D102,Waiting time was a bit long but overall good,3,2025-10-02
+C105,D102,Very professional and knowledgeable about eye issues,5,2025-10-03
+C106,D102,Doctor was kind though consultation was short,4,2025-10-05
+C100,D102,Clear instructions for follow-up care,5,2025-10-06
+C101,D102,Doctor showed genuine concern for my eye health,5,2025-10-07
+C102,D102,Consultation was fine but could be more detailed,3,2025-10-08
